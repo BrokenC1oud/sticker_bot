@@ -1,12 +1,16 @@
 {
   "name": "sticker_bot",
   "private": true,
+  "type": "module",
   "devDependencies": {
-    "@tgcloud/cli": "^0.2.0"
+    "@grammyjs/types": "^5.0.0",
+    "@tgcloud/cli": "^0.2.0",
+    "typescript": "^7.0.2"
   },
   "scripts": {
     "deploy": "tgcloud push",
     "status": "tgcloud status",
-    "run": "tgcloud run"
+    "run": "tgcloud run",
+    "typecheck": "tsc -p jsconfig.json --noEmit"
   }
 }

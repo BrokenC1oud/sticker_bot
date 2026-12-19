@@ -1,0 +1,7 @@
+{
+  // Deno's language server would take over .js files and does not know `sdk`.
+  // The built-in TypeScript language service + jsconfig.json + types/ do.
+  "deno.enable": false,
+  "javascript.suggest.autoImports": true,
+  "javascript.preferences.importModuleSpecifierEnding": "js"
+}
